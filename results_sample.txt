@@ -1,0 +1,63 @@
+============================================================
+                    STUDENT GRADE REPORT
+============================================================
+
+Report Date: 2025-12-17 10:30:45
+Total Students: 3
+Class Average: 81.7%
+
+------------------------------------------------------------
+INDIVIDUAL STUDENT RESULTS
+------------------------------------------------------------
+
+Student: John Smith
+Overall Average: 88.3%
+Overall Grade: B
+Rank: #1
+Comment: Very Good! You're doing well.
+
+Subject-wise Marks:
+  Math              :  85.0% (B)
+  Science           :  92.0% (A)
+  English           :  88.0% (B)
+
+------------------------------------------------------------
+
+Student: Sarah Johnson
+Overall Average: 81.3%
+Overall Grade: B
+Rank: #2
+Comment: Very Good! You're doing well.
+
+Subject-wise Marks:
+  Math              :  78.0% (C)
+  Science           :  81.0% (B)
+  English           :  85.0% (B)
+
+------------------------------------------------------------
+
+Student: Michael Brown
+Overall Average: 75.3%
+Overall Grade: C
+Rank: #3
+Comment: Good. Room for improvement.
+
+Subject-wise Marks:
+  Math              :  72.0% (C)
+  Science           :  68.0% (D)
+  English           :  86.0% (B)
+
+------------------------------------------------------------
+CLASS STATISTICS
+------------------------------------------------------------
+
+Class Average: 81.7%
+Highest Average: 88.3% (John Smith)
+Lowest Average: 75.3% (Michael Brown)
+
+Grade Distribution:
+  A: 0 students (0.0%)
+  B: 2 students (66.7%)
+  C: 1 students (33.3%)
+  D: 0 students (0.0%)
+  F: 0 students (0.0%)

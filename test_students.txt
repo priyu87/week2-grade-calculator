@@ -1,0 +1,43 @@
+Test Data for Student Grade Calculator
+========================================
+
+Sample Student Data for Testing:
+
+1. John Smith
+   Math: 92, Science: 88, English: 95, History: 78, Computer Science: 91
+   Expected Average: 88.8, Expected Grade: B
+
+2. Emma Johnson
+   Math: 85, Science: 79, English: 82, History: 91, Computer Science: 87
+   Expected Average: 84.8, Expected Grade: B
+
+3. Michael Brown
+   Math: 67, Science: 72, English: 68, History: 65, Computer Science: 71
+   Expected Average: 68.6, Expected Grade: D
+
+4. Sarah Wilson
+   Math: 95, Science: 97, English: 93, History: 96, Computer Science: 94
+   Expected Average: 95.0, Expected Grade: A
+
+5. David Miller
+   Math: 58, Science: 62, English: 55, History: 59, Computer Science: 61
+   Expected Average: 59.0, Expected Grade: F
+
+6. Olivia Davis
+   Math: 77, Science: 81, English: 79, History: 76, Computer Science: 82
+   Expected Average: 79.0, Expected Grade: C
+
+Test Scenarios:
+1. Normal inputs (all marks between 0-100)
+2. Boundary values (0, 100, 50)
+3. Invalid inputs (negative numbers, text, empty)
+4. Multiple students with varying performance
+5. Edge cases (all A's, all F's, mixed grades)
+
+Expected Behaviors:
+1. Program should handle all input types gracefully
+2. Should validate marks between 0-100
+3. Should calculate correct averages and grades
+4. Should display formatted results
+5. Should save results to file correctly
+6. Should allow searching for students
